@@ -1,0 +1,1 @@
+# Optik formu tasarlarken, rengini ve kutucuklarını, çoğunlukla ayarlama yaparak, bazen de görsel olarak(sınırlı) müdahale yaparak düzenlenebilir.
